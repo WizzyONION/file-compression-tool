@@ -4,4 +4,8 @@ project(src)
 set(CMAKE_CXX_STANDARD 14)
 
 add_executable(src
-        main.cpp)
+        main.cpp
+        byte_packer.cpp
+        byte_packer.h
+        binary_writer.cpp
+        binary_writer.h)
