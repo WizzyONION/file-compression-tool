@@ -8,4 +8,6 @@ add_executable(src
         byte_packer.cpp
         byte_packer.h
         binary_writer.cpp
-        binary_writer.h)
+        binary_writer.h
+        file_format.cpp
+        file_format.h)
