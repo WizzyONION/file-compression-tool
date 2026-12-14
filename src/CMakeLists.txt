@@ -10,4 +10,6 @@ add_executable(src
         binary_writer.cpp
         binary_writer.h
         file_format.cpp
-        file_format.h)
+        file_format.h
+        metadata_reader.cpp
+        metadata_reader.h)
